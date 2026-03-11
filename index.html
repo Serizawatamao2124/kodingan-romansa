@@ -1,0 +1,1058 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Untuk Cintaku ♡ Website Romantis dengan Bunga Mekar</title>
+    <!-- Import Google Fonts yang estetik -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@700&family=Quicksand:wght@300;400;600&family=Sacramento&display=swap" rel="stylesheet">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Quicksand', sans-serif;
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            position: relative;
+            overflow-x: hidden;
+            background: #000;
+        }
+
+        /* Container untuk semua halaman */
+        .page {
+            min-height: 100vh;
+            width: 100%;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            position: relative;
+            overflow: hidden;
+        }
+
+        /* Background romantis dengan gradien dan bintang */
+        #halaman1 {
+            background: linear-gradient(145deg, #1a0b2e 0%, #2d1b3a 50%, #4a2b4f 100%);
+            position: relative;
+        }
+
+        #halaman2 {
+            background: linear-gradient(145deg, #0b1e2e 0%, #1b2f3a 50%, #2b3f4a 100%);
+            position: relative;
+        }
+
+        #halaman3 {
+            background: linear-gradient(145deg, #2e0b1e 0%, #3a1b2f 50%, #4f2b3f 100%);
+            position: relative;
+        }
+
+        #halaman4 {
+            background: linear-gradient(145deg, #1e2e0b 0%, #2f3a1b 50%, #3f4f2b 100%);
+            position: relative;
+        }
+
+        /* Efek bintang berkelap-kelip */
+        .stars {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            pointer-events: none;
+            z-index: 1;
+        }
+
+        .star {
+            position: absolute;
+            background: white;
+            border-radius: 50%;
+            animation: twinkle var(--duration) ease-in-out infinite;
+            opacity: var(--opacity);
+        }
+
+        @keyframes twinkle {
+            0%, 100% { opacity: var(--opacity); transform: scale(1); }
+            50% { opacity: 1; transform: scale(1.2); }
+        }
+
+        /* Container utama */
+        .container {
+            max-width: 900px;
+            padding: 3rem;
+            text-align: center;
+            background: rgba(255, 255, 255, 0.1);
+            backdrop-filter: blur(15px);
+            border-radius: 60px 60px 60px 60px;
+            box-shadow: 0 30px 60px rgba(0, 0, 0, 0.5),
+                        0 0 0 2px rgba(255, 200, 200, 0.3) inset,
+                        0 0 30px rgba(255, 150, 150, 0.5);
+            margin: 20px;
+            position: relative;
+            z-index: 10;
+            border: 1px solid rgba(255, 255, 255, 0.3);
+            will-change: transform;
+        }
+
+        /* Love background */
+        .love-bg {
+            position: absolute;
+            top: -20px;
+            left: -20px;
+            font-size: 200px;
+            opacity: 0.1;
+            color: #ff9a9e;
+            z-index: -1;
+            animation: floatLove 8s ease-in-out infinite;
+            text-shadow: 0 0 50px #ff6b6b;
+        }
+
+        @keyframes floatLove {
+            0%, 100% { transform: translateY(0) rotate(0deg) scale(1); }
+            33% { transform: translateY(-20px) rotate(5deg) scale(1.05); }
+            66% { transform: translateY(10px) rotate(-5deg) scale(0.95); }
+        }
+
+        /* Kontainer untuk efek partikel (bunga, salju, dll) */
+        .effect-container {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            pointer-events: none;
+            z-index: 5;
+            overflow: hidden;
+        }
+
+        /* Animasi Bunga Mekar dari Bawah */
+        .flower {
+            position: absolute;
+            bottom: -100px;
+            animation: flowerRise 15s linear infinite;
+            will-change: transform;
+        }
+
+        @keyframes flowerRise {
+            0% {
+                bottom: -100px;
+                transform: rotate(0deg) scale(0.5);
+                opacity: 0;
+            }
+            10% {
+                opacity: 0.8;
+                transform: rotate(20deg) scale(0.8);
+            }
+            50% {
+                transform: rotate(180deg) scale(1.2);
+            }
+            90% {
+                opacity: 0.8;
+                transform: rotate(340deg) scale(0.8);
+            }
+            100% {
+                bottom: 100vh;
+                transform: rotate(360deg) scale(0.5);
+                opacity: 0;
+            }
+        }
+
+        .flower-emoji {
+            font-size: 40px;
+            animation: flowerBloom 3s ease-in-out infinite;
+            display: inline-block;
+        }
+
+        @keyframes flowerBloom {
+            0%, 100% { transform: scale(1) rotate(0deg); }
+            25% { transform: scale(1.2) rotate(10deg); }
+            50% { transform: scale(1.3) rotate(-10deg); }
+            75% { transform: scale(1.2) rotate(10deg); }
+        }
+
+        /* Efek Salju Turun */
+        .snowflake {
+            position: absolute;
+            top: -20px;
+            background: white;
+            border-radius: 50%;
+            opacity: 0.8;
+            will-change: transform;
+            animation: fall linear infinite;
+        }
+
+        @keyframes fall {
+            to {
+                transform: translateY(105vh);
+            }
+        }
+
+        /* Efek Kelopak Bunga Berguguran */
+        .petal {
+            position: absolute;
+            top: -20px;
+            font-size: 25px;
+            opacity: 0.9;
+            will-change: transform;
+            animation: petalFall linear infinite;
+        }
+
+        @keyframes petalFall {
+            0% {
+                transform: translateY(-20px) rotate(0deg);
+                opacity: 1;
+            }
+            100% {
+                transform: translateY(105vh) rotate(720deg);
+                opacity: 0;
+            }
+        }
+
+        /* Bunga mekar besar di background */
+        .blooming-flower {
+            position: absolute;
+            width: 150px;
+            height: 150px;
+            z-index: 3;
+            opacity: 0.2;
+            animation: bigBloom 10s ease-in-out infinite;
+        }
+
+        @keyframes bigBloom {
+            0%, 100% { transform: scale(0.8) rotate(0deg); opacity: 0.2; }
+            50% { transform: scale(1.5) rotate(180deg); opacity: 0.4; }
+        }
+
+        /* Animasi teks romantis */
+        @keyframes romanticFade {
+            0% { opacity: 0; transform: translateY(30px) scale(0.9); filter: blur(10px); }
+            100% { opacity: 1; transform: translateY(0) scale(1); filter: blur(0); }
+        }
+
+        @keyframes romanticSlide {
+            0% { opacity: 0; transform: translateX(-100px) rotate(-10deg); }
+            100% { opacity: 1; transform: translateX(0) rotate(0); }
+        }
+
+        @keyframes romanticPop {
+            0% { opacity: 0; transform: scale(0) rotate(-180deg); }
+            70% { transform: scale(1.2) rotate(10deg); }
+            100% { opacity: 1; transform: scale(1) rotate(0); }
+        }
+
+        /* Text styling super romantis */
+        .judul-romantis {
+            font-size: 3.5rem;
+            color: #fff;
+            text-shadow: 0 0 20px #ff6b6b, 0 0 40px #ff4757, 2px 2px 4px rgba(0,0,0,0.5);
+            margin-bottom: 2rem;
+            animation: romanticFade 2s ease;
+            font-family: 'Sacramento', cursive;
+            letter-spacing: 2px;
+        }
+
+        .sub-judul {
+            font-size: 3rem;
+            color: #fff;
+            text-shadow: 0 0 20px #6b5bff, 0 0 40px #4757ff, 2px 2px 4px rgba(0,0,0,0.5);
+            margin-bottom: 2rem;
+            animation: romanticFade 2s ease;
+            font-family: 'Dancing Script', cursive;
+        }
+
+        .kata-romantis {
+            margin: 3rem 0;
+            position: relative;
+        }
+
+        .kata-romantis p {
+            font-size: 2rem;
+            color: #fff;
+            margin: 1.2rem 0;
+            text-shadow: 0 0 10px rgba(255,255,255,0.8), 2px 2px 4px rgba(0,0,0,0.5);
+            line-height: 1.6;
+            font-family: 'Quicksand', sans-serif;
+            font-weight: 300;
+            position: relative;
+            display: inline-block;
+            padding: 0 20px;
+        }
+
+        .kata-romantis p::before,
+        .kata-romantis p::after {
+            content: '🌸';
+            position: absolute;
+            opacity: 0.3;
+            font-size: 1.5rem;
+            animation: flowerBloom 3s ease-in-out infinite;
+        }
+
+        .kata-romantis p::before {
+            left: -30px;
+            top: 50%;
+            transform: translateY(-50%);
+        }
+
+        .kata-romantis p::after {
+            right: -30px;
+            top: 50%;
+            transform: translateY(-50%);
+        }
+
+        /* Animasi per halaman */
+        #halaman1 .kata-romantis p {
+            animation: romanticFade 1.5s ease forwards;
+            opacity: 0;
+        }
+
+        #halaman1 .delay-1 { animation-delay: 0.8s; }
+        #halaman1 .delay-2 { animation-delay: 1.6s; }
+
+        #halaman2 .kata-romantis p {
+            animation: romanticSlide 1.2s ease forwards;
+            opacity: 0;
+        }
+
+        #halaman2 .delay-1 { animation-delay: 0.4s; }
+        #halaman2 .delay-2 { animation-delay: 0.8s; }
+        #halaman2 .delay-3 { animation-delay: 1.2s; }
+
+        #halaman3 .kata-romantis p {
+            animation: romanticPop 0.8s ease forwards;
+            opacity: 0;
+        }
+
+        #halaman3 .delay-1 { animation-delay: 0.3s; }
+        #halaman3 .delay-2 { animation-delay: 0.6s; }
+        #halaman3 .delay-3 { animation-delay: 0.9s; }
+
+        #halaman4 .kata-romantis p {
+            animation: romanticFade 1.5s ease forwards;
+            opacity: 0;
+        }
+
+        #halaman4 .delay-1 { animation-delay: 0.8s; }
+        #halaman4 .delay-2 { animation-delay: 1.6s; }
+
+        /* Tombol navigasi super romantis */
+        .navigasi {
+            display: flex;
+            justify-content: center;
+            gap: 2rem;
+            margin: 3rem 0;
+            flex-wrap: wrap;
+        }
+
+        .tombol {
+            display: inline-block;
+            padding: 1.2rem 2.5rem;
+            background: linear-gradient(45deg, #ff6b6b, #ff8e8e);
+            color: #fff;
+            text-decoration: none;
+            border-radius: 60px;
+            font-size: 1.4rem;
+            border: none;
+            transition: all 0.4s ease;
+            backdrop-filter: blur(5px);
+            margin: 0.5rem;
+            cursor: pointer;
+            font-family: 'Dancing Script', cursive;
+            box-shadow: 0 10px 30px rgba(255, 75, 75, 0.5),
+                        0 0 0 2px rgba(255, 255, 255, 0.3) inset;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .tombol::before {
+            content: '🌹';
+            position: absolute;
+            left: -30px;
+            top: 50%;
+            transform: translateY(-50%);
+            transition: left 0.4s ease;
+            opacity: 0;
+        }
+
+        .tombol::after {
+            content: '🌹';
+            position: absolute;
+            right: -30px;
+            top: 50%;
+            transform: translateY(-50%);
+            transition: right 0.4s ease;
+            opacity: 0;
+        }
+
+        .tombol:hover {
+            transform: scale(1.1) translateY(-5px);
+            box-shadow: 0 20px 40px rgba(255, 75, 75, 0.8),
+                        0 0 0 4px rgba(255, 255, 255, 0.5) inset;
+            background: linear-gradient(45deg, #ff4757, #ff6b6b);
+        }
+
+        .tombol:hover::before {
+            left: 10px;
+            opacity: 1;
+        }
+
+        .tombol:hover::after {
+            right: 10px;
+            opacity: 1;
+        }
+
+        /* Love frame dengan bunga */
+        .love-frame-container {
+            margin: 3rem auto;
+            width: 350px;
+            height: 350px;
+            position: relative;
+        }
+
+        .love-frame-modern {
+            width: 100%;
+            height: 100%;
+            position: relative;
+            cursor: pointer;
+            box-shadow: 0 20px 40px rgba(255, 0, 0, 0.4);
+            animation: loveFloat 4s ease-in-out infinite;
+            clip-path: path('M175, 350 C87.5, 233.33 0, 175 0, 87.5 C0, 35 46.67, 0 87.5, 0 C140, 0 175, 46.67 175, 81.67 C175, 46.67 210, 0 262.5, 0 C303.33, 0 350, 35 350, 87.5 C350, 175 262.5, 233.33 175, 350 Z');
+            background: linear-gradient(45deg, #ff6b6b, #ff4757);
+            overflow: hidden;
+            border: 3px solid rgba(255, 255, 255, 0.5);
+        }
+
+        @keyframes loveFloat {
+            0%, 100% { transform: translateY(0) scale(1); }
+            50% { transform: translateY(-15px) scale(1.02); }
+        }
+
+        .love-image-modern {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: transform 0.8s ease;
+            /* Removed heavy filter animation */
+            will-change: transform;
+        }
+
+        @keyframes imageGlow {
+            0%, 100% { filter: brightness(1) saturate(1); }
+            50% { filter: brightness(1.1) saturate(1.2) hue-rotate(5deg); }
+        }
+
+        .love-frame-modern:hover .love-image-modern {
+            transform: scale(1.15);
+        }
+
+        .love-overlay {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: rgba(255, 75, 75, 0.3);
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            opacity: 0;
+            transition: opacity 0.5s ease;
+            backdrop-filter: blur(2px);
+        }
+
+        .love-frame-modern:hover .love-overlay {
+            opacity: 1;
+        }
+
+        .love-overlay span {
+            font-size: 5rem;
+            color: white;
+            text-shadow: 0 0 40px rgba(255, 255, 255, 0.8);
+            animation: heartbeat 1.2s ease infinite;
+        }
+
+        @keyframes heartbeat {
+            0%, 100% { transform: scale(1); text-shadow: 0 0 30px white; }
+            25% { transform: scale(1.3); text-shadow: 0 0 60px red; }
+            50% { transform: scale(1.1); text-shadow: 0 0 40px pink; }
+            75% { transform: scale(1.3); text-shadow: 0 0 60px gold; }
+        }
+
+        /* Bunga-bunga di sekitar love frame */
+        .surrounding-flowers {
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+            width: 450px;
+            height: 450px;
+            pointer-events: none;
+            z-index: 20;
+        }
+
+        .surrounding-flower {
+            position: absolute;
+            font-size: 30px;
+            animation: surroundBloom 4s ease-in-out infinite;
+        }
+
+        @keyframes surroundBloom {
+            0%, 100% { transform: scale(1) rotate(0deg); opacity: 0.8; }
+            50% { transform: scale(1.3) rotate(20deg); opacity: 1; }
+        }
+
+        /* Pesan spesial */
+        .pesan-spesial {
+            margin: 3rem 0;
+            padding: 2rem;
+            background: rgba(255, 255, 255, 0.15);
+            border-radius: 40px;
+            border: 2px solid rgba(255, 255, 255, 0.5);
+            backdrop-filter: blur(10px);
+            animation: borderGlow 3s ease-in-out infinite;
+        }
+
+        @keyframes borderGlow {
+            0%, 100% { border-color: rgba(255, 200, 200, 0.5); box-shadow: 0 0 30px rgba(255, 100, 100, 0.3); }
+            50% { border-color: rgba(255, 100, 100, 0.8); box-shadow: 0 0 60px rgba(255, 50, 50, 0.6); }
+        }
+
+        .pesan-spesial p {
+            color: #fff;
+            font-size: 1.8rem;
+            margin: 0.8rem 0;
+            text-shadow: 0 0 20px gold;
+            font-family: 'Sacramento', cursive;
+        }
+
+        .nama-pacar {
+            font-style: italic;
+            font-size: 1.3rem !important;
+            opacity: 0.9;
+            color: #ffd700 !important;
+        }
+
+        /* Dekorasi bunga */
+        .dekorasi-bunga {
+            margin-top: 2rem;
+            font-size: 2.5rem;
+            color: #fff;
+            opacity: 0.9;
+            animation: flowerDance 5s ease-in-out infinite;
+            text-shadow: 0 0 30px gold;
+        }
+
+        @keyframes flowerDance {
+            0%, 100% { transform: rotate(0deg) scale(1); letter-spacing: 5px; }
+            25% { transform: rotate(10deg) scale(1.1); letter-spacing: 15px; }
+            50% { transform: rotate(-10deg) scale(1.2); letter-spacing: 20px; }
+            75% { transform: rotate(10deg) scale(1.1); letter-spacing: 15px; }
+        }
+
+        /* Navigasi halaman */
+        .page-navigation {
+            position: fixed;
+            bottom: 30px;
+            left: 50%;
+            transform: translateX(-50%);
+            display: flex;
+            gap: 20px;
+            background: rgba(255, 255, 255, 0.2);
+            padding: 15px 30px;
+            border-radius: 60px;
+            backdrop-filter: blur(15px);
+            z-index: 100;
+            border: 2px solid rgba(255, 255, 255, 0.3);
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+        }
+
+        .page-dot {
+            width: 16px;
+            height: 16px;
+            border-radius: 50%;
+            background: rgba(255, 255, 255, 0.5);
+            cursor: pointer;
+            transition: all 0.4s ease;
+            border: 2px solid transparent;
+        }
+
+        .page-dot.active {
+            background: #ff6b6b;
+            transform: scale(1.5);
+            box-shadow: 0 0 30px #ff6b6b;
+            border-color: white;
+        }
+
+        .page-dot:hover {
+            background: #ff8e8e;
+            transform: scale(1.3);
+        }
+
+        /* Responsive */
+        @media (max-width: 768px) {
+            .judul-romantis {
+                font-size: 2.5rem;
+            }
+            
+            .sub-judul {
+                font-size: 2.2rem;
+            }
+            
+            .kata-romantis p {
+                font-size: 1.4rem;
+            }
+            
+            .love-frame-container {
+                width: 280px;
+                height: 280px;
+            }
+            
+            .tombol {
+                padding: 1rem 2rem;
+                font-size: 1.2rem;
+            }
+            
+            .surrounding-flowers {
+                width: 350px;
+                height: 350px;
+            }
+        }
+
+        /* Tombol Musik */
+        .music-control {
+            position: fixed;
+            top: 20px;
+            right: 20px;
+            z-index: 1000;
+            background: rgba(255, 255, 255, 0.2);
+            width: 50px;
+            height: 50px;
+            border-radius: 50%;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            cursor: pointer;
+            border: 2px solid rgba(255, 255, 255, 0.5);
+            backdrop-filter: blur(5px);
+            animation: pulseMusic 2s infinite;
+        }
+        @keyframes pulseMusic {
+            0% { transform: scale(1); box-shadow: 0 0 0 0 rgba(255, 255, 255, 0.7); }
+            70% { transform: scale(1.05); box-shadow: 0 0 0 10px rgba(255, 255, 255, 0); }
+            100% { transform: scale(1); box-shadow: 0 0 0 0 rgba(255, 255, 255, 0); }
+        }
+
+        /* Welcome Screen Input */
+        .input-nama {
+            width: 100%;
+            max-width: 400px;
+            padding: 1rem;
+            font-size: 1.2rem;
+            border-radius: 20px;
+            border: 2px solid rgba(255, 255, 255, 0.5);
+            background: rgba(0, 0, 0, 0.2);
+            color: white;
+            text-align: center;
+            margin-bottom: 2rem;
+            font-family: 'Quicksand', sans-serif;
+            transition: all 0.3s ease;
+        }
+        .input-nama::placeholder { color: rgba(255, 255, 255, 0.6); }
+        .input-nama:focus {
+            outline: none;
+            border-color: #ff6b6b;
+            box-shadow: 0 0 20px #ff6b6b;
+        }
+    </style>
+</head>
+<body>
+    <!-- Bintang berkelap-kelip -->
+    <div class="stars" id="stars"></div>
+
+    <!-- Taman Bunga Mekar -->
+    <div class="effect-container" id="flowerGarden"></div>
+    <!-- Kontainer Efek Salju -->
+    <div class="effect-container" id="snowContainer" style="display: none;"></div>
+    <!-- Kontainer Efek Kelopak Bunga Gugur -->
+    <div class="effect-container" id="petalContainer" style="display: none;"></div>
+
+    <!-- Bunga mekar besar di pojok-pojok -->
+    <div class="blooming-flower" style="top: 10%; left: 5%;">🌹</div>
+    <div class="blooming-flower" style="top: 20%; right: 5%; animation-delay: -3s;">🌺</div>
+    <div class="blooming-flower" style="bottom: 15%; left: 8%; animation-delay: -5s;">🌸</div>
+    <div class="blooming-flower" style="bottom: 25%; right: 10%; animation-delay: -2s;">🌷</div>
+    <div class="blooming-flower" style="top: 40%; left: 15%; animation-delay: -7s;">🌻</div>
+    <div class="blooming-flower" style="top: 60%; right: 12%; animation-delay: -4s;">🌼</div>
+
+    <!-- Musik Background -->
+    <!-- GANTI 'lagu-kita.mp3' DENGAN NAMA FILE LAGUMU -->
+    <audio id="lagu" loop>
+        <source src="SnapTik.Net_7612818045576285447.mp3" type="audio/mp3">
+    </audio>
+    <div class="music-control" onclick="toggleMusic()">🎵</div>
+
+    <!-- Welcome Screen -->
+    <div id="welcome-screen" class="page" style="display: flex; z-index: 2000; background: linear-gradient(145deg, #1a0b2e 0%, #2d1b3a 50%, #4a2b4f 100%);">
+        <div class="container">
+            <h2 class="sub-judul">Halo, Cantik! ✨</h2>
+            <p style="color: white; font-size: 1.2rem; margin-bottom: 2rem; text-shadow: 0 0 10px white;">Sebelum kita mulai, tulis nama panggilanmu di sini ya...</p>
+            <input type="text" id="namaInput" class="input-nama" placeholder="Contoh: Sayangku" onkeydown="if(event.key === 'Enter') document.querySelector('#welcome-screen .tombol').click()">
+            <div class="navigasi">
+                <button class="tombol" onclick="masukSitus()">Masuk ke Duniaku 🌹</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Halaman 1 -->
+    <div id="halaman1" class="page" style="display: none;">
+        <div class="container">
+            <div class="love-bg">❤️</div>
+            <h1 class="judul-romantis">Untuk <span id="nama-panggilan">Sayangku</span>... 👑</h1>
+            <div class="kata-romantis">
+                <p class="fade-in">"Di antara jutaan bintang di langit,</p>
+                <p class="fade-in delay-1">hanya dirimu yang paling terang</p>
+                <p class="fade-in delay-2">menerangi setiap langkah dalam hidupku"</p>
+            </div>
+            <div class="navigasi">
+                <button class="tombol" onclick="pindahHalaman(2)">Lanjut ke Cerita Kita 🌹</button>
+            </div>
+            <div class="dekorasi-bunga">🌹 🌷 🌸 🌺 🌻 🌼</div>
+        </div>
+    </div>
+
+    <!-- Halaman 2 -->
+    <div id="halaman2" class="page" style="display: none;">
+        <div class="container">
+            <div class="love-bg">💕</div>
+            <h2 class="sub-judul">Cahaya Mataku... ✨</h2>
+            <div class="kata-romantis">
+                <p class="slide-in">"Senyummu bagaikan</p>
+                <p class="slide-in delay-1">mekarnya bunga di pagi hari,</p>
+                <p class="slide-in delay-2">membuat dunia terasa</p>
+                <p class="slide-in delay-3">begindah dan sempurna"</p>
+            </div>
+            <div class="navigasi">
+                <button class="tombol" onclick="pindahHalaman(1)">◀ Kembali</button>
+                <button class="tombol" onclick="pindahHalaman(3)">Lanjut ▶</button>
+            </div>
+            <div class="dekorasi-bunga">💐 🌹 🌷 🌸 🏵️</div>
+        </div>
+    </div>
+
+    <!-- Halaman 3 -->
+    <div id="halaman3" class="page" style="display: none;">
+        <div class="container">
+            <div class="love-bg">💖</div>
+            <h2 class="sub-judul">Janji Hati... 💑</h2>
+            <div class="kata-romantis">
+                <p class="pop-up">"Seperti bunga yang selalu mekar,</p>
+                <p class="pop-up delay-1">begitu pula cintaku padamu</p>
+                <p class="pop-up delay-2">yang akan terus tumbuh</p>
+                <p class="pop-up delay-3">hingga akhir waktu"</p>
+            </div>
+            <div class="navigasi">
+                <button class="tombol" onclick="pindahHalaman(2)">◀ Kembali</button>
+                <button class="tombol" onclick="pindahHalaman(4)">Lihat Hadiah Untukmu 🌹</button>
+            </div>
+            <div class="dekorasi-bunga">🌺 🌹 🌷 🌸 🌼</div>
+        </div>
+    </div>
+
+    <!-- Halaman 4 dengan Gambar Love Shape dan Bunga -->
+    <div id="halaman4" class="page" style="display: none;">
+        <div class="container">
+            <div class="love-bg">💗</div>
+            <h1 class="judul-romantis">Bunga Untuk Bungaku 🌸</h1>
+            
+            <!-- Love frame dengan bunga di sekeliling -->
+            <div class="love-frame-container">
+                <!-- Bunga-bunga di sekitar love -->
+                <div class="surrounding-flowers">
+                    <div class="surrounding-flower" style="top: -40px; left: 50%; transform: translateX(-50%); animation-delay: 0s;">🌹</div>
+                    <div class="surrounding-flower" style="top: 20%; right: -40px; animation-delay: 0.5s;">🌺</div>
+                    <div class="surrounding-flower" style="bottom: 20%; right: -40px; animation-delay: 1s;">🌸</div>
+                    <div class="surrounding-flower" style="bottom: -40px; left: 50%; transform: translateX(-50%); animation-delay: 1.5s;">🌷</div>
+                    <div class="surrounding-flower" style="bottom: 20%; left: -40px; animation-delay: 2s;">🌻</div>
+                    <div class="surrounding-flower" style="top: 20%; left: -40px; animation-delay: 2.5s;">🌼</div>
+                    <div class="surrounding-flower" style="top: -20px; right: 20%; animation-delay: 3s;">🏵️</div>
+                    <div class="surrounding-flower" style="top: -20px; left: 20%; animation-delay: 3.5s;">🌿</div>
+                </div>
+
+                <!-- Love frame dengan foto -->
+                <div class="love-frame-modern">
+                    <!-- GANTI FOTO DISINI -->
+                    <img class="love-image-modern" src="IMG_7203.jpg" alt="Foto Pacar Tersayang">
+                    <div class="love-overlay">
+                        <span>🌹❤️🌹</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="kata-romantis">
+                <p class="fade-in">"Kau adalah bunga tercantik</p>
+                <p class="fade-in delay-1">di taman hatiku, mekar setiap hari</p>
+                <p class="fade-in delay-2">dengan keindahan yang tak pernah layu"</p>
+            </div>
+
+            <div class="navigasi">
+                <button class="tombol" onclick="pindahHalaman(3)">◀ Kembali</button>
+            </div>
+
+            <div class="pesan-spesial">
+                <p>My Love For You Blooms Forever 🌹</p>
+                <p class="nama-pacar">- Dari bunga yang selalu mekar untukmu -</p>
+            </div>
+            
+            <div class="dekorasi-bunga">🌹 🌷 🌸 🌺 🌻 🌼 🏵️</div>
+        </div>
+    </div>
+
+    <!-- Navigasi halaman -->
+    <div class="page-navigation" style="display: none;">
+        <div class="page-dot active" onclick="pindahHalaman(1)"></div>
+        <div class="page-dot" onclick="pindahHalaman(2)"></div>
+        <div class="page-dot" onclick="pindahHalaman(3)"></div>
+        <div class="page-dot" onclick="pindahHalaman(4)"></div>
+    </div>
+
+    <script>
+        // Fungsi membuat bintang
+        function createStars() {
+            const starsContainer = document.getElementById('stars');
+            for (let i = 0; i < 40; i++) { /* Dikurangi dari 80 ke 40 agar ringan */
+                const star = document.createElement('div');
+                star.className = 'star';
+                star.style.left = Math.random() * 100 + '%';
+                star.style.top = Math.random() * 100 + '%';
+                star.style.width = Math.random() * 3 + 'px';
+                star.style.height = star.style.width;
+                star.style.setProperty('--duration', (2 + Math.random() * 4) + 's');
+                star.style.setProperty('--opacity', (0.3 + Math.random() * 0.7));
+                star.style.animationDelay = (Math.random() * 5) + 's';
+                starsContainer.appendChild(star);
+            }
+        }
+
+        // Fungsi membuat bunga mekar berterbangan
+        function createFlowers() {
+            const flowerGarden = document.getElementById('flowerGarden');
+            const flowers = ['🌸', '🌹', '🌺', '🌷', '🌻', '🌼', '🏵️', '💐', '🌿', '🌸'];
+            
+            for (let i = 0; i < 8; i++) { /* Dikurangi dari 15 ke 8 agar smooth */
+                const flower = document.createElement('div');
+                flower.className = 'flower';
+                flower.innerHTML = flowers[Math.floor(Math.random() * flowers.length)];
+                flower.style.left = Math.random() * 100 + '%';
+                flower.style.animationDelay = (Math.random() * 10) + 's';
+                flower.style.animationDuration = (10 + Math.random() * 10) + 's';
+                flower.style.fontSize = (20 + Math.random() * 40) + 'px';
+                flowerGarden.appendChild(flower);
+            }
+        }
+
+        // Fungsi membuat salju turun
+        function createSnow() {
+            const snowContainer = document.getElementById('snowContainer');
+            if (!snowContainer) return;
+            for (let i = 0; i < 25; i++) { /* Dikurangi dari 50 ke 25 agar smooth */
+                const snowflake = document.createElement('div');
+                snowflake.className = 'snowflake';
+                snowflake.style.left = Math.random() * 100 + 'vw';
+                const size = (Math.random() * 4 + 2) + 'px';
+                snowflake.style.width = size;
+                snowflake.style.height = size;
+                snowflake.style.animationDuration = (5 + Math.random() * 10) + 's';
+                snowflake.style.animationDelay = Math.random() * 10 + 's';
+                snowflake.style.opacity = Math.random() * 0.7 + 0.3;
+                snowContainer.appendChild(snowflake);
+            }
+        }
+
+        // Fungsi membuat kelopak bunga berguguran
+        function createFallingPetals() {
+            const petalContainer = document.getElementById('petalContainer');
+            if (!petalContainer) return;
+            const petals = ['🌸', '🌹', '🌺', '🌷', '🤍'];
+            for (let i = 0; i < 10; i++) { /* Dikurangi dari 20 ke 10 agar smooth */
+                const petal = document.createElement('div');
+                petal.className = 'petal';
+                petal.innerHTML = petals[Math.floor(Math.random() * petals.length)];
+                petal.style.left = Math.random() * 100 + 'vw';
+                petal.style.animationDuration = (7 + Math.random() * 8) + 's';
+                petal.style.animationDelay = Math.random() * 10 + 's';
+                petal.style.fontSize = (15 + Math.random() * 15) + 'px';
+                petalContainer.appendChild(petal);
+            }
+        }
+
+        // Fungsi untuk masuk ke situs
+        function masukSitus() {
+            const namaInput = document.getElementById('namaInput');
+            const nama = namaInput.value.trim();
+
+            if (nama === "") {
+                alert("Jangan dikosongin dong, cantik :)");
+                namaInput.focus();
+                return;
+            }
+
+            // Ganti nama di halaman 1
+            document.getElementById('nama-panggilan').innerText = nama;
+
+            // Sembunyikan welcome screen dengan efek fade out
+            const welcomeScreen = document.getElementById('welcome-screen');
+            welcomeScreen.style.transition = 'opacity 1s ease, transform 1s ease';
+            welcomeScreen.style.opacity = '0';
+            welcomeScreen.style.transform = 'scale(1.2)';
+
+            // Tampilkan konten utama setelah fade out selesai
+            setTimeout(() => {
+                welcomeScreen.style.display = 'none';
+                document.getElementById('halaman1').style.display = 'flex';
+                document.querySelector('.page-navigation').style.display = 'flex';
+            }, 1000); // samakan dengan durasi transisi
+
+            // Coba putar musik SEGERA setelah klik
+            if (lagu.paused) {
+                lagu.play().catch(() => { /* Gagal play, tidak apa-apa, tombol masih berfungsi */ });
+            }
+        }
+
+        // Fungsi untuk pindah halaman
+        function pindahHalaman(nomorHalaman) {
+            // Sembunyikan semua halaman
+            document.getElementById('halaman1').style.display = 'none';
+            document.getElementById('halaman2').style.display = 'none';
+            document.getElementById('halaman3').style.display = 'none';
+            document.getElementById('halaman4').style.display = 'none';
+            
+            // Tampilkan halaman yang dipilih
+            document.getElementById('halaman' + nomorHalaman).style.display = 'flex';
+            
+            // Update active dot
+            let dots = document.querySelectorAll('.page-dot');
+            dots.forEach((dot, index) => {
+                if(index + 1 === nomorHalaman) {
+                    dot.classList.add('active');
+                } else {
+                    dot.classList.remove('active');
+                }
+            });
+
+            // KONTROL EFEK BACKGROUND
+            const flowerGarden = document.getElementById('flowerGarden');
+            const snowContainer = document.getElementById('snowContainer');
+            const petalContainer = document.getElementById('petalContainer');
+
+            // Sembunyikan semua container efek
+            flowerGarden.style.display = 'none';
+            snowContainer.style.display = 'none';
+            petalContainer.style.display = 'none';
+
+            // Tampilkan efek berdasarkan halaman
+            switch(nomorHalaman) {
+                case 2: // Halaman 2 dengan salju
+                    snowContainer.style.display = 'block';
+                    break;
+                case 3: // Halaman 3 dengan kelopak berguguran
+                    petalContainer.style.display = 'block';
+                    break;
+                default: // Halaman 1 dan 4 dengan bunga mekar dari bawah
+                    flowerGarden.style.display = 'block';
+                    break;
+            }
+        }
+
+        // Inisialisasi
+        createStars();
+        createFlowers();
+        createSnow();
+        createFallingPetals();
+
+        // Kontrol Musik
+        const lagu = document.getElementById('lagu');
+        const tombolMusik = document.querySelector('.music-control');
+
+        function toggleMusic() {
+            if (lagu.paused) {
+                lagu.play();
+            } else {
+                lagu.pause();
+            }
+        }
+
+        // Fungsi untuk sinkronisasi UI dengan status audio
+        const syncMusicUI = () => {
+            if (!lagu.paused) { // jika sedang berputar
+                tombolMusik.innerHTML = '🎵';
+                tombolMusik.style.animation = 'pulseMusic 2s infinite';
+            } else { // jika dijeda
+                tombolMusik.innerHTML = '🔇';
+                tombolMusik.style.animation = 'none';
+            }
+        };
+
+        // Dengarkan event play dan pause untuk menjaga UI tetap sinkron
+        lagu.addEventListener('play', syncMusicUI);
+        lagu.addEventListener('pause', syncMusicUI);
+
+        // Atur UI musik awal
+        syncMusicUI();
+
+        // Navigasi dengan keyboard
+        document.addEventListener('keydown', function(e) {
+            let halamanAktif = 1;
+            for(let i = 1; i <= 4; i++) {
+                if(document.getElementById('halaman' + i).style.display === 'flex') {
+                    halamanAktif = i;
+                    break;
+                }
+            }
+            
+            if(e.key === 'ArrowRight' && halamanAktif < 4) {
+                pindahHalaman(halamanAktif + 1);
+            } else if(e.key === 'ArrowLeft' && halamanAktif > 1) {
+                pindahHalaman(halamanAktif - 1);
+            }
+        });
+
+        // Swipe untuk HP
+        let touchStartX = 0;
+        let touchEndX = 0;
+
+        document.addEventListener('touchstart', e => {
+            touchStartX = e.changedTouches[0].screenX;
+        });
+
+        document.addEventListener('touchend', e => {
+            touchEndX = e.changedTouches[0].screenX;
+            
+            let halamanAktif = 1;
+            for(let i = 1; i <= 4; i++) {
+                if(document.getElementById('halaman' + i).style.display === 'flex') {
+                    halamanAktif = i;
+                    break;
+                }
+            }
+
+            if (touchEndX < touchStartX - 50 && halamanAktif < 4) {
+                pindahHalaman(halamanAktif + 1);
+            } else if (touchEndX > touchStartX + 50 && halamanAktif > 1) {
+                pindahHalaman(halamanAktif - 1);
+            }
+        });
+
+        // Efek klik pada love frame
+        document.addEventListener('click', function(e) {
+            if(e.target.closest('.love-frame-modern')) {
+                alert('🌹 I Love You More Than All Flowers in The World 🌹');
+            }
+        });
+    </script>
+</body>
+</html>
